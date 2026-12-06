@@ -35,4 +35,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url><loc>https://stemosoft.com/werewolf/privacy/</loc></url>
+  <url><loc>https://stemosoft.com/werewolf/terms/</loc></url>
 </urlset>
