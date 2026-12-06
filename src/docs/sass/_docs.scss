@@ -324,6 +324,38 @@
 	max-width: 186px;
 }
 
+.werewolf-stores {
+  margin-top: 0.75rem;
+  color: #43516a;
+  font-size: 0.9rem;
+}
+
+.docs-policy.werewolf-product .description-header {
+  font-size: clamp(2rem, 2.2vw + 1.2rem, 3.35rem);
+  scroll-margin-top: 96px;
+}
+
+@include desktop {
+  .werewolf-scenes .expanded .expanded__inner {
+    grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+  }
+
+  .werewolf-scenes .expanded:nth-child(even) .expanded__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 220px);
+  }
+
+  .werewolf-scenes .expanded__content {
+    width: auto;
+  }
+}
+
+.werewolf-council {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+}
+
 .home-section--team {
 	padding-top: 1.4rem;
 }
