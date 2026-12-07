@@ -4,7 +4,6 @@ const docsRouter = express.Router();
 //--- Documentation pages
 docsRouter.get('/', (req,res) => res.render('index'));
 docsRouter.get(['/werewolfHollow', '/werewolfHollow.html'], (req,res) => res.render('./privacyPolicies/werewolfHollow'));
-docsRouter.get('/deviceHub', (req,res) => res.render('./privacyPolicies/deviceHub'));
 docsRouter.get('/liveTextScreen', (req,res) => res.render('./privacyPolicies/liveTextScreen'));
 docsRouter.get('/airSofiaScreen', (req,res) => res.render('./privacyPolicies/airSofiaScreen'));
 docsRouter.get('/greenTicketScreen', (req,res) => res.render('./privacyPolicies/greenTicketScreen'));
