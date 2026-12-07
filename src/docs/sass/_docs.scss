@@ -204,7 +204,7 @@
 	animation-delay: 0s;
 }
 
-.creative-device--hub {
+.creative-device--wolf {
 	right: 16%;
 	bottom: 16%;
 	animation-delay: 0.4s;
@@ -253,75 +253,35 @@
 
 .apps-grid {
 	display: grid;
-	grid-template-columns: 1fr;
-	gap: 1rem;
-
-	@include tablet {
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-	}
-
-	@include desktop {
-		grid-template-columns: repeat(3, minmax(0, 1fr));
-	}
-}
-
-.app-card {
-	display: flex;
-	flex-direction: column;
-	gap: 0.7rem;
-	min-height: 100%;
-	padding: 1.25rem;
-	border-radius: 24px;
-	border: 1px solid rgba(193, 208, 234, 0.9);
-	background: rgba(255, 255, 255, 0.9);
-	box-shadow: 0 18px 34px rgba(24, 43, 79, 0.1);
-}
-
-.app-card__header {
-	display: flex;
-	align-items: center;
 	gap: 0.75rem;
 }
 
-.app-card__icon {
-	width: 72px;
-	height: 72px;
-	border-radius: 18px;
-	object-fit: cover;
-	flex-shrink: 0;
-}
+.productivity { margin-top: 2rem; }
+.productivity h3 { margin: 0 0 0.75rem; font-size: 1.25rem; }
 
-.app-card__title {
-	margin: 0;
-	font-size: 1.8rem;
-	line-height: 1.1;
-}
-
-.app-card__text {
-	margin: 0;
-	font-size: 1.03rem;
-	line-height: 1.6;
-	color: rgba(22, 32, 51, 0.86);
-}
-
-.app-card__link {
-	color: #0a7cff;
-	font-weight: 800;
-	font-size: 1.12rem;
-	margin-top: 0.1rem;
-}
-
-.app-card__stores {
-	margin-top: auto;
+.app-card {
 	display: grid;
-	gap: 0.45rem;
-	width: fit-content;
+	grid-template-columns: 66px minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 1.375rem;
+	padding: 1.25rem 1.5rem;
+	border-radius: 20px;
+	border: 1px solid #c1d0ea;
+	background: rgba(255, 255, 255, 0.9);
 }
-
-.app-card__stores img {
-	height: 44px;
-	width: auto;
-	max-width: 186px;
+.app-card__icon { width: 66px; height: 66px; border-radius: 16px; object-fit: contain; }
+.fox-icon { padding: 10px; background: #31251e; box-sizing: border-box; }
+.app-card__title { margin: 0 0 0.3rem; font-size: 1.4rem; line-height: 1.2; }
+.app-card__text { margin: 0; max-width: 61ch; line-height: 1.5; }
+.app-card__link { color: #075fb5; font-weight: 700; }
+.app-card__actions { display: grid; justify-items: end; gap: 0.5rem; }
+.app-card__stores { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.app-card__stores img { width: auto; height: 28px; display: block; }
+.app-card .werewolf-stores { margin: 0; font-size: 0.8rem; }
+@media (max-width: 750px) {
+	.app-card { grid-template-columns: 52px minmax(0, 1fr); gap: 10px 14px; padding: 1rem; }
+	.app-card__icon { width: 52px; height: 52px; align-self: start; border-radius: 13px; }
+	.app-card__actions { grid-column: 2; justify-items: start; }
 }
 
 .werewolf-stores {
@@ -394,6 +354,22 @@
 
 .site-home #pre-content {
 	white-space: pre-line;
+}
+
+@media (prefers-color-scheme: dark) {
+	.site-home {
+		background: radial-gradient(ellipse at 86% 12%, #1d2925, transparent 34%),
+			radial-gradient(ellipse at 12% 12%, #192237, transparent 42%), #191c1e;
+		color: #eeede9;
+	}
+	.home-nav, .app-card, .team-card, .creative-device { background: #1b1e20; border-color: #30415b; }
+	.home-brand, .home-nav__links a, .home-hero__title, .section-title, .app-card__title, .team-card__name,
+	.productivity h3 { color: #eeede9; }
+	.home-nav__links a { background: transparent; border-color: #30415b; }
+	.home-hero__text, .app-card__text, .team-card__text, .app-card .werewolf-stores { color: #c6c6c6; }
+	.app-card__link, .home-hero__subtitle { color: #81bdff; }
+	.creative-stage { background: linear-gradient(145deg, #191c1d 30%, #202c3d); border-color: #314767; }
+	.home-section--team { background: #1b1f23; }
 }
 
 /* Documentation page redesign */
