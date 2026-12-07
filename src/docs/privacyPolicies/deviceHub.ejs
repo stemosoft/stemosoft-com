@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <%_
+    currentPage = "/docs";
+    pagePath = "/deviceHub.html";
+    pageTitle = "Device Hub | Smart home devices | stemosoft";
+    pageDescription = "Device Hub brings home devices together, from irrigation pumps to smoke detectors and automatic fish feeders. Coming soon from Stemosoft.";
+    pageImage = "/images/wip_hi_res_icon.png";
+    pageImageAlt = "Device Hub icon";
+  _%>
+  <title><%= pageTitle %></title>
+  <%- include('../partials/metadata') %>
+  <link rel="stylesheet" href="<%= asset('css/style.min.css') %>">
+</head>
+<body class="site-home product-page">
+  <%- include('../partials/product_header') %>
+  <main class="container product-main">
+    <section class="product-hero" id="app-info">
+      <div class="product-intro">
+        <h1>Device Hub</h1>
+        <p>Manage your home devices in one place, from a pump that waters your flowers to smoke detectors and an automatic fish feeder.</p>
+        <p class="product-availability">Coming soon</p>
+      </div>
+      <div class="product-art device-art"><img src="./images/wip_hi_res_icon.png" alt=""></div>
+    </section>
+  </main>
+  <%- include('../partials/footer') %>
+  <%- include('../partials/analytics') %>
+</body>
+</html>

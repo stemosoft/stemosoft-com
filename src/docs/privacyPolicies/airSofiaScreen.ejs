@@ -3,7 +3,7 @@
 
 <head>
 	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<%_
 		currentPage = "/docs";
 		pagePath = "/airSofiaScreen";
@@ -33,155 +33,108 @@
 	<link rel='stylesheet' href='<%= asset("css/style.min.css") %>' />
 </head>
 
-<body class="docs-policy">
-	<!-- <%- include('../partials/nav') %> -->
-
-	<div class="page__header_o">
-		<div class="container">
-			<div class="page__header__content_o">
-				<div id="stemosoftHeader">
-					<a href='/' class="navbar__logo">stemosoft</a>
-				</div>
-				<div class="page__header__content__inner_o" id='navConverter'>
-					<h1 class="page__header__title_o">
-						<img id="small-image" src="./images/airSofia/icon-29@3x.png" class="expanded__image">
-						Air Sofia</h1>
-				</div>
-			</div>
-		</div>
+<body class="site-home product-page">
+  <%- include('../partials/product_header') %>
+  <main class="container product-main">
+    <section class="product-hero" id="app-info">
+      <div class="product-intro">
+        <img class="product-icon" width="72" height="72" src="./images/airSofia/hi_res_icon.png" alt="">
+        <h1>Air Sofia</h1>
+        <p>Check air quality in Sofia, Thessaloniki, Ohrid, and Nicosia. Choose the stations you follow and keep their readings together.</p>
+        <div class="product-stores">
+          <a href="https://apps.apple.com/bg/app/air-sofia/id1505198018"><img src="./images/app_store_badge.png" alt="Download on the App Store"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.airsofia&amp;hl=en"><img src="./images/play_store_badge.png" alt="Get it on Google Play"></a>
+        </div>
+      </div>
+      <div class="product-art"><img src="./images/airSofia/screen1.jpg" alt="Air Sofia air quality screen"></div>
+    </section>
+    <nav class="product-sections" aria-label="On this page"><a href="#details">Features</a><a href="#privacy-policy">Privacy policy</a></nav>
+    <section id="details" class="product-details">
+      <h2>Features</h2>
+      <%- include('../partials/product_features', { features: [
+  {
+    "image": "./images/airSofia/screen1.jpg",
+    "alt": "Air Sofia screenshot: Check air quality in Sofia",
+    "title": "Check air quality in Sofia",
+    "text": "Find out about air pollution in your city with one click!"
+  },
+  {
+    "image": "./images/airSofia/screen2.jpg",
+    "alt": "Air Sofia screenshot: Choose your stations",
+    "title": "Choose your stations",
+    "text": "You can choose between more than 50 available stations in four cities."
+  },
+  {
+    "image": "./images/airSofia/screen3.jpg",
+    "alt": "Air Sofia screenshot: Personalize your station screen",
+    "title": "Personalize your station screen",
+    "text": "Add all relevant stations for you, so they can be easily accessible. With dark mode support you can change the look of your app the way you like"
+  }
+] }) %>
+    </section>
+    <section class="product-policy" id="privacy-policy">
+      <h2>Privacy policy</h2>
+<div>
+	<strong>Privacy Policy</strong>
+	<p>
+		Stemosoft built the Air Sofia app as
+		a Free app. This SERVICE is provided by
+		Stemosoft at no cost and is intended for use as
+		is.
+	</p>
+	<p>
+		The terms used in this Privacy Policy have the same meanings
+		as in our Terms and Conditions, which is accessible at
+		Air Sofia unless otherwise defined in this Privacy Policy.
+	</p>
+	<p>
+		Air Sofia <strong>does not</strong> collect or store any personal information for its users!
+	</p>
+	<div>
+		<p>
+			Link to privacy policy of third party service providers used
+			by the app
+		</p>
+		<ul>
+			<li><a href="https://airthings-project.com/privacy-policy/" target="_blank"
+					rel="noopener noreferrer">Air Things Projects</a></li>
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+			<!---->
+		</ul>
 	</div>
-	<div id="navBarMenu" class="page">
-		<div class="side-nav-menu-wrap container">
-			<div class="side-nav-menu">
-				<ul class="vMenu">
-					<li class="nav-menu-item"><a href="#app-info">What is Air Sofia&trade;</a></li>
-					<li class="nav-menu-item"><a href="#details">Details</a></li>
-					<li class="nav-menu-item"><a href="#privacy-policy">Privacy policy</a></li>
-				</ul>
-			</div>
-			<div class="page__inner">
-				<!-- <div id="border_divider"></div> -->
-
-				<div class="page__main_o">
-					<div class="container">
-						<div class="text_container_o text_container_o--center">
-							<div class="step__media">
-							</div>
-							<h1 class="description-header" id="app-info">What is Air Sofia&trade;?</h1>
-							<div>
-								Air Sofia shows you readable and easy to personalize, real time air quality data for Sofia, Thessaloniki, Ohrid and Nicosia with no advertisements!
-							</div>
-							<h1 class="description-header" id="details">Details</h1>
-							<div>
-								<div class="expanded landing__section">
-									<div class="container">
-										<div class="expanded__inner">
-											<div class="expanded__media">
-												<img src="./images/airSofia/screen1.jpg" class="expanded__image">
-											</div>
-											<div class="expanded__content">
-												<h2 class="expanded__title">Check air quality in Sofia</h2>
-												<p class="expanded__text">Find out about air pollution in your city with one click!</p>
-											</div>
-										</div>
-									</div>
-								</div>
-								<div class="expanded landing__section">
-									<div class="container">
-										<div class="expanded__inner">
-											<div class="expanded__media">
-												<img src="./images/airSofia/screen2.jpg" class="expanded__image">
-											</div>
-											<div class="expanded__content">
-												<h2 class="expanded__title">Choose your stations</h2>
-												<p class="expanded__text">You can choose between more than 50 available stations in four cities.</p>
-											</div>
-										</div>
-									</div>
-								</div>
-								<div class="expanded landing__section">
-									<div class="container">
-										<div class="expanded__inner">
-											<div class="expanded__media">
-												<img src="./images/airSofia/screen3.jpg" class="expanded__image">
-											</div>
-											<div class="expanded__content">
-												<h2 class="expanded__title">Personalize your station screen</h2>
-												<p class="expanded__text">Add all relevant stations for you, so they can be easily accessible. 
-												</br>
-													With dark mode support you can change the look of your app the way you like</p>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-							<h1 class="description-header" id="privacy-policy">Privacy policy</h1>
-							<div>
-								<strong>Privacy Policy</strong>
-								<p>
-									Stemosoft built the Air Sofia app as
-									a Free app. This SERVICE is provided by
-									Stemosoft at no cost and is intended for use as
-									is.
-								</p>
-								<p>
-									The terms used in this Privacy Policy have the same meanings
-									as in our Terms and Conditions, which is accessible at
-									Air Sofia unless otherwise defined in this Privacy Policy.
-								</p>
-								<p>
-									Air Sofia <strong>does not</strong> collect or store any personal information for its users!
-								</p>
-								<div>
-									<p>
-										Link to privacy policy of third party service providers used
-										by the app
-									</p>
-									<ul>
-										<li><a href="https://airthings-project.com/privacy-policy/" target="_blank"
-												rel="noopener noreferrer">Air Things Projects</a></li>
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-										<!---->
-									</ul>
-								</div>
-								<p><strong>Changes to This Privacy Policy</strong></p>
-								<p>
-									I may update our Privacy Policy from
-									time to time. Thus, you are advised to review this page
-									periodically for any changes. I will
-									notify you of any changes by posting the new Privacy Policy on
-									this page.
-								</p>
-								<p>This policy is effective as of 2020-07-04</p>
-								<p><strong>Contact Us</strong></p>
-								<p>
-									If you have any questions or suggestions about my
-									Privacy Policy, do not hesitate to contact me at stemosoft@gmail.com.
-								</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-		<%- include('../partials/footer') %>
-		<script src='<%= asset("js/app.min.js") %>'></script>
-		<%- include('../partials/analytics') %>
+	<p><strong>Changes to This Privacy Policy</strong></p>
+	<p>
+		I may update our Privacy Policy from
+		time to time. Thus, you are advised to review this page
+		periodically for any changes. I will
+		notify you of any changes by posting the new Privacy Policy on
+		this page.
+	</p>
+	<p>This policy is effective as of 2020-07-04</p>
+	<p><strong>Contact Us</strong></p>
+	<p>
+		If you have any questions or suggestions about my
+		Privacy Policy, do not hesitate to contact me at stemosoft@gmail.com.
+	</p>
+</div>
+    </section>
+  </main>
+  <%- include('../partials/footer') %>
+  <%- include('../partials/analytics') %>
 </body>
-
 </html>

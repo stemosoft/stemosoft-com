@@ -1,0 +1,13 @@
+<div class="feature-list">
+  <% for (const feature of features) { %>
+    <article class="feature-row">
+      <a href="<%= feature.image %>" aria-label="View full screenshot for <%= feature.title %>">
+        <img src="<%= feature.image %>" alt="<%= feature.alt %>" loading="lazy">
+      </a>
+      <div>
+        <h3><%= feature.title %></h3>
+        <p><%= feature.text %></p>
+      </div>
+    </article>
+  <% } %>
+</div>

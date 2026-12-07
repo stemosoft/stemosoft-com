@@ -16,159 +16,128 @@
   <%- include('../partials/metadata') %>
   <link rel="stylesheet" href="<%= asset('css/style.min.css') %>">
 </head>
-<body class="docs-policy werewolf-product">
-  <header class="page__header_o">
-    <div class="container">
-      <div class="page__header__content_o">
-        <div id="stemosoftHeader"><a class="navbar__logo" href="/">stemosoft</a></div>
-        <div class="page__header__content__inner_o">
-          <h1 class="page__header__title_o"><img id="small-image" src="./images/werewolf-hollow/icon.png" class="expanded__image" alt="">Werewolf Hollow</h1>
-        </div>
+<body class="site-home product-page">
+  <%- include('../partials/product_header') %>
+  <main class="container product-main">
+    <section class="product-hero" id="app-info">
+      <div class="product-intro">
+        <img class="product-icon" width="72" height="72" src="./images/werewolf-hollow/icon.png" alt="">
+        <h1>Werewolf Hollow</h1>
+        <p>Your best friend says they’re the Seer. So does the person across the table. Which one do you believe?</p>
+        <%- include('../partials/werewolf_stores') %>
       </div>
-    </div>
-  </header>
-  <div id="navBarMenu" class="page">
-    <div class="side-nav-menu-wrap container">
-      <nav class="side-nav-menu" aria-label="Werewolf Hollow sections">
-        <ul class="vMenu">
-          <li class="nav-menu-item highlightHeader"><a href="#app-info">What is Werewolf Hollow?</a></li>
-          <li class="nav-menu-item"><a href="#details">Details</a></li>
-          <li class="nav-menu-item"><a href="#privacy-policy">Privacy policy</a></li>
-          <li class="nav-menu-item"><a href="#terms-of-use">Terms of use</a></li>
-          <li class="nav-menu-item"><a href="#delete-account">Delete your account</a></li>
-        </ul>
-      </nav>
-      <main class="page__inner">
-        <div class="page__main_o">
-          <div class="container">
-            <div class="text_container_o text_container_o--center">
-              <h2 class="description-header" id="app-info">What is Werewolf Hollow?</h2>
-              <p>Your best friend says they’re the Seer. So does the person across the table. Which one do you believe?</p>
-              <p>Gather 3 to 16 players in one room. Each player reads a secret role on their own phone. At night, the wolves choose a victim. At dawn, the village has to talk its way to the truth. Every vote is public, even when your reasons aren’t.</p>
-              <img src="./images/werewolf-hollow/village-council.webp" class="werewolf-council" width="1024" height="500" alt="Three villagers at a lantern-lit table. One hides a card while a wolf’s shadow falls between them.">
-              <%- include('../partials/werewolf_stores') %>
-              <h2 class="description-header" id="details">Details</h2>
-              <p>Choose <strong>Play as a guest</strong> and give yourself a table name. One person hosts. Everyone else joins with the six-digit room code or scans the QR code. Each device needs an internet connection.</p>
-              <div class="werewolf-scenes">
-                <div class="expanded landing__section">
-                  <div class="expanded__inner">
-                    <div class="expanded__media"><img loading="lazy" src="./images/werewolf-hollow/01-private-role.webp" width="432" height="768" alt="Iris’s private Werewolf card with the eye control for hiding her role." class="expanded__image"></div>
-                    <div class="expanded__content"><h3 class="expanded__title">Keep a straight face</h3><p class="expanded__text">Read your role on your own phone. Tap the eye to hide it before anyone leans over.</p></div>
-                  </div>
-                </div>
-                <div class="expanded landing__section">
-                  <div class="expanded__inner">
-                    <div class="expanded__media"><img loading="lazy" src="./images/werewolf-hollow/03-night-action.webp" width="432" height="768" alt="The Seer chooses a player to investigate on her night turn." class="expanded__image"></div>
-                    <div class="expanded__content"><h3 class="expanded__title">Learn something after dark</h3><p class="expanded__text">The wolves choose a target together. The Seer can investigate a player, and the Doctor can protect someone until morning.</p></div>
-                  </div>
-                </div>
-                <div class="expanded landing__section">
-                  <div class="expanded__inner">
-                    <div class="expanded__media"><img loading="lazy" src="./images/werewolf-hollow/04-discussion.webp" width="432" height="768" alt="The village discussion shows Rowan with two nominations." class="expanded__image"></div>
-                    <div class="expanded__content"><h3 class="expanded__title">Make your case at dawn</h3><p class="expanded__text">Ask why someone voted the way they did. Nominate a suspect, then let them give their defense.</p></div>
-                  </div>
-                </div>
-                <div class="expanded landing__section">
-                  <div class="expanded__inner">
-                    <div class="expanded__media"><img loading="lazy" src="./images/werewolf-hollow/02-public-vote.webp" width="432" height="768" alt="A public ballot shows named votes to eliminate or spare Rowan." class="expanded__image"></div>
-                    <div class="expanded__content"><h3 class="expanded__title">Let the table decide</h3><p class="expanded__text">The living players vote to eliminate or spare the accused. Once the result is in, everyone can see who took which side.</p></div>
-                  </div>
-                </div>
-              </div>
-              <p>Play Classic, or add five roles with Classic+. Choose computer narration in English or Bulgarian so everyone plays, or give an extra seat to a human narrator. The host can adjust the deck and timers and start a rematch with the same group.</p>
-              <h2 class="description-header" id="privacy-policy">Werewolf Hollow privacy policy</h2>
-              <p>Last updated <time datetime="2026-12-06">6 December 2026</time></p>
-              <p>Stemosoft provides Werewolf Hollow, a party game that people play together in the same room. This policy explains what happens to your information when you play on Android or iOS. You can play as a guest and use a nickname.</p>
+      <div class="product-art"><img src="./images/werewolf-hollow/village-council.webp" alt="Villagers at a lantern-lit table, with a wolf’s shadow behind them."></div>
+    </section>
+    <nav class="product-sections" aria-label="On this page"><a href="#details">How to play</a><a href="#privacy-policy">Privacy policy</a><a href="#terms-of-use">Terms of use</a><a href="#delete-account">Delete your account</a></nav>
+    <section class="product-details" id="details">
+      <h2>How to play</h2>
+      <p>Gather 3 to 16 players in one room. Each player reads a secret role on their own phone. At night, the wolves choose a victim. At dawn, the village has to talk its way to the truth. Every vote is public, even when your reasons aren’t.</p>
+      <p>Choose <strong>Play as a guest</strong> and give yourself a table name. One person hosts. Everyone else joins with the six-digit room code or scans the QR code. Each device needs an internet connection.</p>
+      <%- include('../partials/product_features', { features: [
+  {
+    "image": "./images/werewolf-hollow/01-private-role.webp",
+    "alt": "Iris’s private Werewolf card with the eye control for hiding her role.",
+    "title": "Keep a straight face",
+    "text": "Read your role on your own phone. Tap the eye to hide it before anyone leans over."
+  },
+  {
+    "image": "./images/werewolf-hollow/03-night-action.webp",
+    "alt": "The Seer chooses a player to investigate on her night turn.",
+    "title": "Learn something after dark",
+    "text": "The wolves choose a target together. The Seer can investigate a player, and the Doctor can protect someone until morning."
+  },
+  {
+    "image": "./images/werewolf-hollow/04-discussion.webp",
+    "alt": "The village discussion shows Rowan with two nominations.",
+    "title": "Make your case at dawn",
+    "text": "Ask why someone voted the way they did. Nominate a suspect, then let them give their defense."
+  },
+  {
+    "image": "./images/werewolf-hollow/02-public-vote.webp",
+    "alt": "A public ballot shows named votes to eliminate or spare Rowan.",
+    "title": "Let the table decide",
+    "text": "The living players vote to eliminate or spare the accused. Once the result is in, everyone can see who took which side."
+  }
+] }) %>
+      <p>Play Classic, or add five roles with Classic+. Choose computer narration in English or Bulgarian so everyone plays, or give an extra seat to a human narrator. The host can adjust the deck and timers and start a rematch with the same group.</p>
+    </section>
+    <section class="product-policy" id="privacy-policy">
+      <h2>Werewolf Hollow privacy policy</h2>
+<p>Last updated <time datetime="2026-12-06">6 December 2026</time></p>
+<p>Stemosoft provides Werewolf Hollow, a party game that people play together in the same room. This policy explains what happens to your information when you play on Android or iOS. You can play as a guest and use a nickname.</p>
 
-              <h3>Your account</h3>
-              <p>When you choose <strong>Play as a guest</strong>, Google Firebase Authentication creates an account identifier so the game can recognise your seat. You can play as a guest without providing a name or email address to sign in. You choose a table name separately when you host or join a room.</p>
-              <p>If you choose Google or Apple sign-in where available, your provider sends Firebase a sign-in credential and account information. This can include your provider identifier, email address and profile name. Apple may supply a private relay address. The game uses your account identifier to restore your seat and limit access to your private card.</p>
+<h3>Your account</h3>
+<p>When you choose <strong>Play as a guest</strong>, Google Firebase Authentication creates an account identifier so the game can recognise your seat. You can play as a guest without providing a name or email address to sign in. You choose a table name separately when you host or join a room.</p>
+<p>If you choose Google or Apple sign-in where available, your provider sends Firebase a sign-in credential and account information. This can include your provider identifier, email address and profile name. Apple may supply a private relay address. The game uses your account identifier to restore your seat and limit access to your private card.</p>
 
-              <h3>What your table can see</h3>
-              <p>The game server stores the room code, table names, seats, connection status and room settings. It also stores roles, choices, nominations, votes and results. These records keep everyone’s game in sync and let you reconnect.</p>
-              <p>People in the room can see the roster, public nominations and named votes. Secret roles and night actions are shown according to the game rules. A human narrator can see information needed to run the game. At the end, the table can see the final roles and recorded player activity.</p>
-              <p>Use a nickname and share your room code only with the people you want to play with. Werewolf Hollow is intended for players aged 13 and older. Keep addresses, school names and contact details out of table names.</p>
+<h3>What your table can see</h3>
+<p>The game server stores the room code, table names, seats, connection status and room settings. It also stores roles, choices, nominations, votes and results. These records keep everyone’s game in sync and let you reconnect.</p>
+<p>People in the room can see the roster, public nominations and named votes. Secret roles and night actions are shown according to the game rules. A human narrator can see information needed to run the game. At the end, the table can see the final roles and recorded player activity.</p>
+<p>Use a nickname and share your room code only with the people you want to play with. Werewolf Hollow is intended for players aged 13 and older. Keep addresses, school names and contact details out of table names.</p>
 
-              <h3>Camera and device storage</h3>
-              <p>If you choose to scan a room QR code, the camera reads it on your device. Camera images stay on the device. The app uses the six-digit code to join the room. You can also type it. Players talk face to face, and the app plays prerecorded narration without recording the conversation.</p>
-              <p>Your device keeps sign-in information, your saved room and table name, and a local copy of game data so you can return to play. It also saves preferences such as interface language, role visibility and volume.</p>
+<h3>Camera and device storage</h3>
+<p>If you choose to scan a room QR code, the camera reads it on your device. Camera images stay on the device. The app uses the six-digit code to join the room. You can also type it. Players talk face to face, and the app plays prerecorded narration without recording the conversation.</p>
+<p>Your device keeps sign-in information, your saved room and table name, and a local copy of game data so you can return to play. It also saves preferences such as interface language, role visibility and volume.</p>
 
-              <h3>Service providers and security</h3>
-              <p>Stemosoft uses Google Firebase to sign players in, store room records and process game actions. Connections to these services are encrypted in transit. Firebase Authentication uses technical information such as IP addresses and browser or app identifiers to prevent abuse. Firebase App Check uses Google Play Integrity on Android and Apple App Attest on iOS to check that requests come from the app. <a href="https://firebase.google.com/support/privacy">Read about Firebase’s data handling</a>.</p>
-              <p>Google’s ML Kit reads QR codes on Android. It sends Google technical information about the scanner, such as the app and device versions, an installation identifier, how the scanner is used, errors and response times. Google uses this information to maintain the scanner and measure its performance. <a href="https://developers.google.com/ml-kit/android-data-disclosure">See Google’s scanner data disclosures</a>.</p>
-              <p>The game has no advertising. Stemosoft does not sell players’ personal information.</p>
+<h3>Service providers and security</h3>
+<p>Stemosoft uses Google Firebase to sign players in, store room records and process game actions. Connections to these services are encrypted in transit. Firebase Authentication uses technical information such as IP addresses and browser or app identifiers to prevent abuse. Firebase App Check uses Google Play Integrity on Android and Apple App Attest on iOS to check that requests come from the app. <a href="https://firebase.google.com/support/privacy">Read about Firebase’s data handling</a>.</p>
+<p>Google’s ML Kit reads QR codes on Android. It sends Google technical information about the scanner, such as the app and device versions, an installation identifier, how the scanner is used, errors and response times. Google uses this information to maintain the scanner and measure its performance. <a href="https://developers.google.com/ml-kit/android-data-disclosure">See Google’s scanner data disclosures</a>.</p>
+<p>The game has no advertising. Stemosoft does not sell players’ personal information.</p>
 
-              <h3>How long information is kept</h3>
-              <p>Account information stays with the account until deletion. Room and match records can remain after a session ends so the group can reconnect, review the result or play again. Leaving a room releases your seat. Uninstalling the app alone leaves your online account in place.</p>
-              <p>If you email support, we receive your email address and the details you send. We use them to respond, verify ownership or investigate a report. A private guest deletion code, if you request one, lets us verify a later request. The game server stores a one-way fingerprint of that code. Firebase keeps some authentication logs for security and removes backup copies on its own retention schedule.</p>
+<h3>How long information is kept</h3>
+<p>Account information stays with the account until deletion. Room and match records can remain after a session ends so the group can reconnect, review the result or play again. Leaving a room releases your seat. Uninstalling the app alone leaves your online account in place.</p>
+<p>If you email support, we receive your email address and the details you send. We use them to respond, verify ownership or investigate a report. A private guest deletion code, if you request one, lets us verify a later request. The game server stores a one-way fingerprint of that code. Firebase keeps some authentication logs for security and removes backup copies on its own retention schedule.</p>
 
-              <p>You can <a href="#delete-account">delete your account and associated game data</a> in the app or by email.</p>
+<p>You can <a href="#delete-account">delete your account and associated game data</a> in the app or by email.</p>
 
-              <h3>Privacy questions and requests</h3>
-              <p>Email <a href="mailto:stemosoft@gmail.com?subject=Werewolf%20privacy">stemosoft@gmail.com</a> to ask about your information or request access, correction or deletion. A parent or guardian may write on behalf of a child. We may ask for information to verify the request. Keep passwords and sign-in codes private.</p>
-              <h2 class="description-header" id="terms-of-use">Werewolf Hollow terms of use</h2>
-              <p>Last updated <time datetime="2026-12-06">6 December 2026</time></p>
-              <p>These terms cover Werewolf Hollow, the party game provided by stemosoft. They apply whether you play as a guest or use a linked account.</p>
+<h3>Privacy questions and requests</h3>
+<p>Email <a href="mailto:stemosoft@gmail.com?subject=Werewolf%20privacy">stemosoft@gmail.com</a> to ask about your information or request access, correction or deletion. A parent or guardian may write on behalf of a child. We may ask for information to verify the request. Keep passwords and sign-in codes private.</p>
+    </section>
+    <section class="product-policy" id="terms-of-use">
+      <h2>Werewolf Hollow terms of use</h2>
+<p>Last updated <time datetime="2026-12-06">6 December 2026</time></p>
+<p>These terms cover Werewolf Hollow, the party game provided by stemosoft. They apply whether you play as a guest or use a linked account.</p>
 
-              <h3>Joining a game</h3>
-              <p>Only join rooms you have been invited to. Share the room code or QR code with the people you intend to play with. Use a nickname that you are comfortable showing to everyone in the room. Keep your full name, school, address and contact details private.</p>
+<h3>Joining a game</h3>
+<p>Only join rooms you have been invited to. Share the room code or QR code with the people you intend to play with. Use a nickname that you are comfortable showing to everyone in the room. Keep your full name, school, address and contact details private.</p>
 
-              <p>Werewolf Hollow is intended for players aged 13 and older. Younger teens should ask a parent or guardian for help linking an account or contacting support. A parent or guardian can contact stemosoft about a child’s account.</p>
+<p>Werewolf Hollow is intended for players aged 13 and older. Younger teens should ask a parent or guardian for help linking an account or contacting support. A parent or guardian can contact stemosoft about a child’s account.</p>
 
-              <h3>Playing with others</h3>
-              <p>Bluffing about your role is part of Werewolf. Treat the people at the table with respect. These rules apply to table names, clues and any other content you share through the game.</p>
-              <ul>
-                <li>Do not threaten, bully, harass or impersonate another person.</li>
-                <li>Do not share hateful, sexually explicit, exploitative or illegal content, or content that infringes another person’s rights.</li>
-                <li>Keep other people’s personal information private unless you have their permission to share it.</li>
-                <li>Do not access someone else’s account, private cards or room without permission, or deliberately disrupt the service.</li>
-              </ul>
+<h3>Playing with others</h3>
+<p>Bluffing about your role is part of Werewolf. Treat the people at the table with respect. These rules apply to table names, clues and any other content you share through the game.</p>
+<ul>
+  <li>Do not threaten, bully, harass or impersonate another person.</li>
+  <li>Do not share hateful, sexually explicit, exploitative or illegal content, or content that infringes another person’s rights.</li>
+  <li>Keep other people’s personal information private unless you have their permission to share it.</li>
+  <li>Do not access someone else’s account, private cards or room without permission, or deliberately disrupt the service.</li>
+</ul>
 
-              <h3>Reporting a problem</h3>
-              <p>To report abusive content or conduct, email <a href="mailto:stemosoft@gmail.com?subject=Werewolf%20report">stemosoft@gmail.com</a>. Include the table name involved, the approximate time and a short description so we can identify the incident. Keep passwords and sign-in codes private. We may remove content or restrict access in response to misuse.</p>
+<h3>Reporting a problem</h3>
+<p>To report abusive content or conduct, email <a href="mailto:stemosoft@gmail.com?subject=Werewolf%20report">stemosoft@gmail.com</a>. Include the table name involved, the approximate time and a short description so we can identify the incident. Keep passwords and sign-in codes private. We may remove content or restrict access in response to misuse.</p>
 
-              <h3>Your account</h3>
-              <p>You can stop playing at any time. On the signed-in home screen, open <strong>Account options</strong> and choose <strong>Delete Werewolf account</strong>. You can also <a href="#delete-account">request deletion online</a> after uninstalling. We verify ownership before acting on an email request. Read our <a href="#privacy-policy">Privacy Policy</a> for details about your information.</p>
+<h3>Your account</h3>
+<p>You can stop playing at any time. On the signed-in home screen, open <strong>Account options</strong> and choose <strong>Delete Werewolf account</strong>. You can also <a href="#delete-account">request deletion online</a> after uninstalling. We verify ownership before acting on an email request. Read our <a href="#privacy-policy">Privacy Policy</a> for details about your information.</p>
 
-              <h3>App-store terms and your rights</h3>
-              <p>The applicable store terms also govern your download. For the App Store version, see <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard software licence</a>. These terms preserve the consumer rights you have under applicable law.</p>
-              <h2 class="description-header" id="delete-account">Delete your Werewolf Hollow account</h2>
-              <p>You can permanently delete your Werewolf Hollow account and its game data in the app or by emailing stemosoft after uninstalling it.</p>
-              <h3>In the app</h3>
-              <p>On the signed-in home screen, open <strong>Account options</strong>, choose <strong>Delete Werewolf account</strong> and confirm.</p>
-              <h3>By email</h3>
-              <p><a href="mailto:stemosoft@gmail.com?subject=Delete%20my%20Werewolf%20account">Email a deletion request</a>, or write to <strong>stemosoft@gmail.com</strong> with the subject “Delete my Werewolf account”. Include your sign-in method so we can verify ownership.</p>
-              <ul>
-                <li><strong>Google or Apple:</strong> Include the email address you used to sign in, including an Apple relay address if applicable.</li>
-                <li><strong>Guest:</strong> If you previously saved your private guest deletion code, include it in your request. If you have lost it, contact support to discuss verification.</li>
-              </ul>
-              <p>Keep passwords and sign-in codes private. Support verifies ownership before deleting an account.</p>
-              <h3>What gets deleted</h3>
-              <p>Deletion removes your Werewolf sign-in account, table names, seats, private role cards, associated game data and guest deletion code. If other players are in your room, they keep their seats and settings and return to the lobby. Your Google or Apple account stays active. The <a href="#privacy-policy">privacy policy</a> explains how Firebase handles security logs and backup copies.</p>
-
-            </div>
-          </div>
-        </div>
-      </main>
-    </div>
-  </div>
+<h3>App-store terms and your rights</h3>
+<p>The applicable store terms also govern your download. For the App Store version, see <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard software licence</a>. These terms preserve the consumer rights you have under applicable law.</p>
+    </section>
+    <section class="product-policy" id="delete-account">
+      <h2>Delete your Werewolf Hollow account</h2>
+<p>You can permanently delete your Werewolf Hollow account and its game data in the app or by emailing stemosoft after uninstalling it.</p>
+<h3>In the app</h3>
+<p>On the signed-in home screen, open <strong>Account options</strong>, choose <strong>Delete Werewolf account</strong> and confirm.</p>
+<h3>By email</h3>
+<p><a href="mailto:stemosoft@gmail.com?subject=Delete%20my%20Werewolf%20account">Email a deletion request</a>, or write to <strong>stemosoft@gmail.com</strong> with the subject “Delete my Werewolf account”. Include your sign-in method so we can verify ownership.</p>
+<ul>
+  <li><strong>Google or Apple:</strong> Include the email address you used to sign in, including an Apple relay address if applicable.</li>
+  <li><strong>Guest:</strong> If you previously saved your private guest deletion code, include it in your request. If you have lost it, contact support to discuss verification.</li>
+</ul>
+<p>Keep passwords and sign-in codes private. Support verifies ownership before deleting an account.</p>
+<h3>What gets deleted</h3>
+<p>Deletion removes your Werewolf sign-in account, table names, seats, private role cards, associated game data and guest deletion code. If other players are in your room, they keep their seats and settings and return to the lobby. Your Google or Apple account stays active. The <a href="#privacy-policy">privacy policy</a> explains how Firebase handles security logs and backup copies.</p>
+    </section>
+  </main>
   <%- include('../partials/footer') %>
-  <script src="<%= asset('js/app.min.js') %>"></script>
-  <script>
-    function restoreSection() {
-      const heading = document.getElementById(location.hash.slice(1));
-      if (heading && heading.classList.contains('description-header')) {
-        requestAnimationFrame(() => {
-          heading.scrollIntoView();
-          for (const link of document.querySelectorAll('.side-nav-menu a')) {
-            link.parentElement.classList.toggle('highlightHeader', link.hash === location.hash);
-          }
-        });
-      }
-    }
-    window.addEventListener('pageshow', restoreSection);
-    window.addEventListener('hashchange', restoreSection);
-  </script>
   <%- include('../partials/analytics') %>
 </body>
 </html>
